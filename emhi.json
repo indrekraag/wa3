@@ -1,0 +1,214 @@
+{
+  "source": "EMHI / Estonian Weather Service",
+  "source_url": "https://www.ilmateenistus.ee/ilma_andmed/xml/observations.php",
+  "observation_time": "2026-12-05T18:29:26+00:00",
+  "fetched_at": "2026-12-05T18:29:26.620776+00:00",
+  "stations": {
+    "26124": {
+      "name": "Lääne-Nigula",
+      "wmocode": "26124",
+      "latitude": 58.951083333359826,
+      "longitude": 23.81566666709052,
+      "phenomenon": "Overcast",
+      "visibility": 10.0,
+      "precipitations": 0.0,
+      "airpressure": 1030.7,
+      "relativehumidity": 99.1,
+      "airtemperature": 2.8,
+      "winddirection": 221.0,
+      "windspeed": 5.3,
+      "windspeedmax": 6.9,
+      "waterlevel": null,
+      "waterlevel_eh2000": null,
+      "watertemperature": null,
+      "uvindex": null,
+      "sunshineduration": 20.0,
+      "globalradiation": null
+    },
+    "26123": {
+      "name": "Haapsalu",
+      "wmocode": "26123",
+      "latitude": 58.945277777444446,
+      "longitude": 23.55527777777778,
+      "phenomenon": null,
+      "visibility": null,
+      "precipitations": 0.1,
+      "airpressure": 1030.7,
+      "relativehumidity": 99.4,
+      "airtemperature": 2.9,
+      "winddirection": 215.0,
+      "windspeed": 1.5,
+      "windspeedmax": 3.5,
+      "waterlevel": null,
+      "waterlevel_eh2000": null,
+      "watertemperature": null,
+      "uvindex": 0.0,
+      "sunshineduration": null,
+      "globalradiation": -3.158
+    }
+  },
+  "warnings": [
+    {
+      "event": "Fog Level 1",
+      "severity": "Moderate",
+      "areaDesc": "Põlva county",
+      "onset": "2026-12-05T10:00:00+00:00",
+      "expires": "2026-12-06T05:00:00+00:00",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "country": "EE"
+    },
+    {
+      "event": "Fog Level 1",
+      "severity": "Moderate",
+      "areaDesc": "Jõgeva county",
+      "onset": "2026-12-05T11:00:00+00:00",
+      "expires": "2026-12-06T01:00:00+00:00",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "country": "EE"
+    },
+    {
+      "event": "Fog Level 1",
+      "severity": "Moderate",
+      "areaDesc": "Rapla county",
+      "onset": "2026-12-05T10:00:00+00:00",
+      "expires": "2026-12-05T22:00:00+00:00",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "country": "EE"
+    },
+    {
+      "event": "Wind Level 1",
+      "severity": "Moderate",
+      "areaDesc": "Northern Baltic Sea",
+      "onset": "2026-12-05T19:00:00+00:00",
+      "expires": "2026-12-06T03:00:00+00:00",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "country": "EE"
+    },
+    {
+      "event": "Wind Level 1",
+      "severity": "Moderate",
+      "areaDesc": "Northern Baltic Sea",
+      "onset": "2026-12-06T03:00:00+00:00",
+      "expires": "2026-12-06T14:00:00+00:00",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "country": "EE"
+    },
+    {
+      "event": "Wind Level 1",
+      "severity": "Moderate",
+      "areaDesc": "Port of Tallinn",
+      "onset": "2026-12-05T19:00:00+00:00",
+      "expires": "2026-12-06T07:00:00+00:00",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "country": "EE"
+    },
+    {
+      "event": "Wind Level 1",
+      "severity": "Moderate",
+      "areaDesc": "Port of Tallinn",
+      "onset": "2026-12-06T07:00:00+00:00",
+      "expires": "2026-12-07T03:00:00+00:00",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "country": "EE"
+    },
+    {
+      "event": "Wind Level 1",
+      "severity": "Moderate",
+      "areaDesc": "Eastern Gulf of Finland",
+      "onset": "2026-12-05T19:00:00+00:00",
+      "expires": "2026-12-06T08:00:00+00:00",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "country": "EE"
+    },
+    {
+      "event": "Wind Level 1",
+      "severity": "Moderate",
+      "areaDesc": "Eastern Gulf of Finland",
+      "onset": "2026-12-06T08:00:00+00:00",
+      "expires": "2026-12-07T05:00:00+00:00",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "country": "EE"
+    },
+    {
+      "event": "Wind Level 1",
+      "severity": "Moderate",
+      "areaDesc": "Western Gulf of Finland",
+      "onset": "2026-12-06T07:00:00+00:00",
+      "expires": "2026-12-07T03:00:00+00:00",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "country": "EE"
+    },
+    {
+      "event": "Wind Level 1",
+      "severity": "Moderate",
+      "areaDesc": "Western Gulf of Finland",
+      "onset": "2026-12-05T19:00:00+00:00",
+      "expires": "2026-12-06T07:00:00+00:00",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "country": "EE"
+    },
+    {
+      "event": "Warning for gale-force winds",
+      "severity": "Moderate",
+      "areaDesc": "Suomenlahden itäosa, Suomenlahden länsiosa, Selkämeren eteläosa, Perämeren eteläosa, Perämeren pohjoisosa",
+      "onset": "2026-12-05T18:13:15+00:00",
+      "expires": "2026-12-05T22:00:00+00:00",
+      "urgency": "Future",
+      "certainty": "Likely",
+      "country": "FI"
+    },
+    {
+      "event": "Traffic weather warning",
+      "severity": "Moderate",
+      "areaDesc": "Kemi, Tornio, Keminmaa, Tervola, Simo, Ranua, Posio, Salla, Kemijärvi, Rovaniemi, Ylitornio, Pello, Kolari, Muonio, Kittilä, Sodankylä, Pelkosenniemi, Savukoski, Inari, Utsjoki, Enontekiö",
+      "onset": "2026-12-05T18:13:15+00:00",
+      "expires": "2026-12-06T06:00:00+00:00",
+      "urgency": "Future",
+      "certainty": "Likely",
+      "country": "FI"
+    },
+    {
+      "event": "Warning for gale-force winds",
+      "severity": "Moderate",
+      "areaDesc": "Selkämeren eteläosa, Selkämeren pohjoisosa",
+      "onset": "2026-12-06T09:00:00+00:00",
+      "expires": "2026-12-06T22:00:00+00:00",
+      "urgency": "Future",
+      "certainty": "Likely",
+      "country": "FI"
+    },
+    {
+      "event": "Traffic weather warning",
+      "severity": "Moderate",
+      "areaDesc": "Kainuu, Pudasjärvi, Taivalkoski, Kuusamo",
+      "onset": "2026-12-06T02:00:00+00:00",
+      "expires": "2026-12-06T09:00:00+00:00",
+      "urgency": "Future",
+      "certainty": "Possible",
+      "country": "FI"
+    },
+    {
+      "event": "Warning for gale-force winds",
+      "severity": "Moderate",
+      "areaDesc": "Merenkurkku, Perämeren eteläosa, Perämeren pohjoisosa",
+      "onset": "2026-12-06T06:00:00+00:00",
+      "expires": "2026-12-06T13:00:00+00:00",
+      "urgency": "Future",
+      "certainty": "Likely",
+      "country": "FI"
+    }
+  ],
+  "warnings_source": "MeteoAlarm / Estonian Environment Agency CAP feed",
+  "warnings_scope": "all-Estonia + all-Finland (MeteoAlarm EE+FI, tagged per warning)"
+}
